@@ -1,0 +1,14 @@
+CARE FLOW AI — SYNTHETIC RESIDENT ASSESSMENT
+FICTIONAL SAMPLE — NOT FOR CLINICAL USE
+
+Resident: Eleanor Brooks (fictional)
+Facility: Willow Creek Center (fictional)
+Assessment date: 2026-12-10
+
+Documentation excerpt:
+The resident record references recent mobility observations and an unsteady transfer noted by staff. The current baseline and date of the observation should be confirmed against the resident's current care plan.
+
+The assessment also references appetite and weight documentation. Confirm the dates and measurements in the source record and compare with the existing care-plan documentation. No clinical conclusion is made in this synthetic sample.
+
+Reviewer note:
+This sample intentionally includes incomplete information. A qualified reviewer must inspect the original record and determine whether follow-up is appropriate.
